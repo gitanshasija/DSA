@@ -1,0 +1,17 @@
+class Solution {
+    public int repeatedStringMatch(String a, String b) {
+        int i = 1;
+        boolean notfound = false;
+        String str = a;
+        while(true){
+            if(str.contains(b)) return i;
+
+            if(str.length() >=  b.length()){
+                if(notfound) return -1;
+                notfound = true;
+            }
+            str = str + a;
+            i++;
+        }
+    }
+}
